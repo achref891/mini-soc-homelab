@@ -1,0 +1,38 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+secrets/
+credentials/
+
+# Logs and captures
+*.log
+*.pcap
+*.pcapng
+eve.json
+alerts.json
+archives.json
+*.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ML artifacts: review before publishing
+*.pkl
+*.joblib
+*.h5
+*.pt
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
