@@ -1,0 +1,24 @@
+<group name="local,suricata,">
+
+  <rule id="100100" level="10">
+    <if_sid>86601</if_sid>
+    <field name="alert.signature">^LOCAL Possible TCP SYN Port Scan$</field>
+    <description>Mini-SOC: TCP SYN port scan detected from $(src_ip)</description>
+    <group>suricata,port_scan,</group>
+  </rule>
+
+  <rule id="100200" level="10">
+    <if_sid>86601</if_sid>
+    <field name="alert.signature">^LOCAL Possible SQL Injection - DVWA$</field>
+    <description>Mini-SOC: SQL Injection detected from $(src_ip)</description>
+    <group>suricata,web_attack,sqli,</group>
+  </rule>
+
+  <rule id="100201" level="10">
+    <if_sid>86601</if_sid>
+    <field name="alert.signature">^LOCAL Possible Reflected XSS - DVWA$</field>
+    <description>Mini-SOC: Reflected XSS detected from $(src_ip)</description>
+    <group>suricata,web_attack,xss,</group>
+  </rule>
+
+</group>
