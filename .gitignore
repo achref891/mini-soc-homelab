@@ -24,6 +24,8 @@ __pycache__/
 .venv/
 venv/
 .ipynb_checkpoints/
+.pytest_cache/
+.coverage
 
 # ML artifacts: review before publishing
 *.pkl
