@@ -36,3 +36,9 @@ venv/
 Thumbs.db
 .vscode/
 .idea/
+
+# Layer 04 - Machine Learning datasets
+layer-04-machine-learning/datasets/raw/*
+layer-04-machine-learning/datasets/processed/*
+!layer-04-machine-learning/datasets/raw/.gitkeep
+!layer-04-machine-learning/datasets/processed/.gitkeep
