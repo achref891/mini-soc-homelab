@@ -8,5 +8,3 @@ Review rules, decoders and Active Response scripts for credentials, internal ide
 ## Suricata
 Review HOME_NET, interface names, rule paths and output destinations. Publish only the relevant sanitized configuration snippets and local rules unless the full configuration has been audited.
 
-## Secrets
-Never commit passwords, API keys, tokens or private keys. Use placeholders and environment variables.
